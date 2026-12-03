@@ -17,10 +17,10 @@ int main ()
 
 // Get the starting populations
 cout << "Enter the initial population of town A: ";
-cin >> growthA;
+cin >> townA;
 
-cout << "Enter the initial population or town B: ";
-cin >> growthA;
+cout << "Enter the initial population of town B: ";
+cin >>  townB;
 
 //Get the annual growth rates
 cout << "Enter the growth rate of town A (%): ";
